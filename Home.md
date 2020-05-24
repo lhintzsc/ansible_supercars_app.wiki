@@ -43,7 +43,7 @@ Login as Tomcat server user and start server
 * sudo su - tomcat
 * cd /opt/tomcat/apache-tomcat-8.0.30/bin/
 * ./catalina.sh start
-* http://IP/Cars_Sample_App/home.jsp
+* http://10.51.71.53:8080/Cars_Sample_App/angular/index.html#/
 * exit
 
 Configure Java agent
@@ -131,10 +131,6 @@ Install Analytics Agent
 * debug service appdynamics-machine-agent restart
 * enable with a user that has the necessary access rights in Analytics -> Configuration -> select App -> select transactions -> save
 * curl http://localhost:9091/healthcheck?pretty=true
-
-Generate load
-* cd ~
-* sudo ./generate-load.sh &
 
 Install DB Agent
 * cd /opt/appd/db_agent/
