@@ -35,7 +35,7 @@ Unzip Agents to AppDynamics directory
 * sudo unzip machineagent-bundle-64bit-linux-4.5.16.2357.zip -d /opt/appd/machine_agent
 * sudo unzip AppServerAgent-4.5.16.28759.zip -d /opt/appd/java_agent
 * sudo unzip db-agent-4.5.5.985.zip -d /opt/appd/db_agent
-* sudo chown -R root:appd /opt/appd/
+* sudo chown -R appd:appd /opt/appd/
 * sudo chmod -R u=rwx,g=rwx,o=rx /opt/appd/
 
 Login as Tomcat server user and start server
