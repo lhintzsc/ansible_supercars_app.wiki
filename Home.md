@@ -78,7 +78,7 @@ Restart Tomcat
 Check Java Agent in Controller
 * Check Top-Tab: Applications, Side-Tab: Tiers and Nodes (agent must pop-up even w/o traffic)
 * Check Setting: AppDynamics Agents, App Server Agent (find your unique host-id)
-* Generate traffic by clicking around in the application http://IP/Cars_Sample_App/home.jsp
+* Generate traffic by clicking around in the application http://IP:8080/Cars_Sample_App/angular/index.html#/
 * Check Top-Tab: applications, Side-Tab Application Dashboard (compare Flow-Map)
 
 Configure Server Agent
