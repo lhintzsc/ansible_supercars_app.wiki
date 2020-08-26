@@ -1,5 +1,7 @@
 The playbooks and the roles provide a sample application that can be instrumented using AppDynamics. The instrumentation can be done manually or via playbooks. For a manual instrumentation, you would deploy the supercars application without AppDynamics. Afterwards, you can follow the manual instrumentation steps described in this Wiki article.
 
+![alt text](https://github.com/lhintzsc/ansible_supercars_app/blob/master/docs/Architecture.png)
+
 For the instrumentation, you can use an AppDynamics trial account:
 
 * https://www.appdynamics.com/free-trial/
