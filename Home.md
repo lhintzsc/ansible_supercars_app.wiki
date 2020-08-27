@@ -62,7 +62,7 @@ sudo chown -R appd:appd /opt/appd/
 sudo chmod -R u=rwx,g=rwx,o=rx /opt/appd/
 ```
 
-# Login as Tomcat server user and start server
+# Login as Tomcat user and start server
 
 ```
 sudo su - tomcat
