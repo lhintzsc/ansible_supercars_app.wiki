@@ -164,6 +164,7 @@ check running processes ps -aux | grep appd | vi -
 ```
 cd /opt/appd/machine_agent/extensions/NetVizExtension/agent/conf
 ```
+
 ```
 sudo vim agent_config.lua
 ```
@@ -180,7 +181,7 @@ service appdynamics-machine-agent restart
 sudo vi /opt/appd/machine_agent/monitors/analytics-agent/monitor.xml
 ```
 
-set \<enabled\>true\</enabled\>
+* set \<enabled\>true\</enabled\>
 
 ```
 sudo vi /opt/appd/machine_agent/monitors/analytics-agent/conf/analytics-agent.properties
@@ -241,8 +242,10 @@ EXIT;
 
 ```
 sudo service iptables stop (stop firewall on VM or open specific port 3306)
-test connection with SQL client (e.g. DBeaver, SQuirreL) and nmap -p 3306 IP
 ```
+
+*test connection with SQL client (e.g. DBeaver, SQuirreL) and nmap -p 3306 IP
+
 
 # Create DB user to collect HW metrics
 
@@ -253,9 +256,11 @@ sudo vim /etc/ssh/sshd_config
 set PasswordAuthentication yes
 unset PasswordAuthentication no (e.g. use comment)
 ```
+```
 sudo vim /etc/ssh/ssh_config
 ```
 * set PasswordAuthentication yes
+
 ```
 service sshd restart
 ```
