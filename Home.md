@@ -81,6 +81,9 @@ chmod +x /opt/tomcat/apache-tomcat-8.0.30/bin/setenv.sh
 chown tomcat /opt/tomcat/apache-tomcat-8.0.30/bin/setenv.sh
 chgrp tomcat /opt/tomcat/apache-tomcat-8.0.30/bin/setenv.sh
 echo 'export CATALINA_OPTS="$CATALINA_OPTS -javaagent:/opt/appd/java_agent/javaagent.jar -Dappdynamics.agent.uniqueHostId=RAVELLO_VM"' \> /opt/tomcat/apache-tomcat-8.0.30/bin/setenv.sh
+```
+
+```
 sudo vim /opt/appd/java_agent/conf/controller-info.xml
 ```
 
