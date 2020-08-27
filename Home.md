@@ -12,7 +12,7 @@ This Wiki assumes that you are using CentOS7 as operating system.
 
 # Installation of needed packages
 
-```
+```bash
 sudo yum install unzip vim nmap
 sudo yum update -y nss curl libcurl
 ```
