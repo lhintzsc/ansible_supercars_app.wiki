@@ -163,8 +163,12 @@ check running processes ps -aux | grep appd | vi -
 
 ```
 cd /opt/appd/machine_agent/extensions/NetVizExtension/agent/conf
+```
+```
 sudo vim agent_config.lua
-change to UNIQUE_HOST_ID = "RAVELLO_VM"
+```
+* change to UNIQUE_HOST_ID = "RAVELLO_VM"
+```
 cd /opt/appd/machine_agent/extensions/NetVizExtension/
 sudo ./install-extension.sh
 service appdynamics-machine-agent restart
