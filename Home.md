@@ -275,4 +275,6 @@ service sshd restart
 * Set SSH Port = 22
 * Set Username = dbuser (user on linux machine)
 * Set Password = dbuser (user on linux machine)
-* sudo vim /opt/appd/db_agent/logs/agent.log (check logs)
+```
+sudo vim /opt/appd/db_agent/logs/agent.log (check logs)
+```
