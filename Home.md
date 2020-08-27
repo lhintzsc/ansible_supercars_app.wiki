@@ -244,7 +244,7 @@ EXIT;
 sudo service iptables stop (stop firewall on VM or open specific port 3306)
 ```
 
-*test connection with SQL client (e.g. DBeaver, SQuirreL) and nmap -p 3306 IP
+* test connection with SQL client (e.g. DBeaver, SQuirreL) and nmap -p 3306 IP
 
 
 # Create DB user to collect HW metrics
